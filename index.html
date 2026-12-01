@@ -23,13 +23,13 @@
       content="Planning, 3D modelling, interiors and civil construction delivered by The Green Builders in Jalandhar. Starting at Rs 1,450/sq ft."
     />
     <meta name="twitter:image" content="/render-elevation-01.jpg" />
-    <link rel="icon" type="image/png" href="/logo.png" />
+    <link rel="icon" type="image/png" href="/assets/aistudio/logo_a9fb2470.png" />
 
-    <!-- Google Fonts: Instrument Sans + Gurmukhi & Devanagari fallbacks -->
+    <!-- Google Fonts: Playfair Display (Architectural Display) + Plus Jakarta Sans (Executive UI) + Gurmukhi & Devanagari -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=Noto+Sans+Devanagari:wght@400;500;600&family=Noto+Sans+Gurmukhi:wght@400;500;600&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Noto+Sans+Gurmukhi:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
       rel="stylesheet"
     />
 
@@ -51,7 +51,7 @@
         "name": "The Green Builders",
         "description": "Home construction, architectural planning, 3D modelling, civil structure, and interior design services in Jalandhar, Punjab.",
         "image": "/render-elevation-01.jpg",
-        "logo": "/logo.png",
+        "logo": "/assets/aistudio/logo_a9fb2470.png",
         "telephone": "+91 75279 74172",
         "priceRange": "From Rs 1,450 per sq ft",
         "address": {
@@ -87,11 +87,14 @@
          ================================================================ -->
     <header id="sticky-nav" class="sticky-nav" aria-label="Primary navigation">
       <div class="sticky-nav__inner container">
-        <a href="#top" class="brand-lockup brand-lockup--sticky">
-          <span class="brand-emblem">
-            <img src="/logo.png" alt="The Green Builders logo" width="34" height="34" />
-          </span>
-          <span class="brand-name">The Green Builders</span>
+        <a href="#top" class="brand-lockup brand-lockup--sticky" aria-label="The Green Builders Home">
+          <img
+            class="brand-logo-img"
+            src="/assets/aistudio/logo_a9fb2470.png"
+            alt="The Green Builders"
+            height="46"
+          />
+          <span class="sr-only">The Green Builders</span>
         </a>
 
         <nav class="sticky-nav__links" aria-label="Section links">
@@ -131,11 +134,14 @@
       <div class="mobile-drawer__backdrop" data-close-drawer></div>
       <div class="mobile-drawer__panel" role="dialog" aria-modal="true" aria-label="Site navigation">
         <div class="mobile-drawer__head">
-          <a href="#top" class="brand-lockup brand-lockup--sticky" data-close-drawer>
-            <span class="brand-emblem">
-              <img src="/logo.png" alt="The Green Builders logo" width="32" height="32" />
-            </span>
-            <span class="brand-name">The Green Builders</span>
+          <a href="#top" class="brand-lockup brand-lockup--sticky" data-close-drawer aria-label="The Green Builders Home">
+            <img
+              class="brand-logo-img brand-logo-img--drawer"
+              src="/assets/aistudio/logo_a9fb2470.png"
+              alt="The Green Builders"
+              height="42"
+            />
+            <span class="sr-only">The Green Builders</span>
           </a>
           <button type="button" class="icon-close-btn" data-close-drawer aria-label="Close menu">
             <i data-lucide="x" aria-hidden="true"></i>
@@ -206,10 +212,14 @@
       <div class="ui">
         <div class="hero-bar">
           <a href="#top" class="hero-brand" aria-label="The Green Builders Home">
-            <span class="hero-brand__mark">
-              <img src="/logo.png" alt="The Green Builders emblem" />
+            <span class="hero-brand__logo-wrap">
+              <img
+                class="hero-brand__logo"
+                src="/assets/aistudio/logo_a9fb2470.png"
+                alt="The Green Builders"
+              />
             </span>
-            <span class="hero-brand__wordmark">The Green Builders</span>
+            <span class="sr-only">The Green Builders</span>
           </a>
 
           <nav class="hero-nav" aria-label="Hero navigation">
@@ -1210,11 +1220,17 @@
       <div class="container">
         <div class="footer-grid">
           <div class="footer-brand">
-            <a href="#top" class="brand-lockup brand-lockup--footer">
-              <span class="brand-emblem">
-                <img src="/logo.png" alt="The Green Builders logo" width="36" height="36" loading="lazy" />
+            <a href="#top" class="brand-lockup brand-lockup--footer" aria-label="The Green Builders Home">
+              <span class="footer-logo-plate">
+                <img
+                  class="brand-logo-img brand-logo-img--footer"
+                  src="/assets/aistudio/logo_a9fb2470.png"
+                  alt="The Green Builders"
+                  height="52"
+                  loading="lazy"
+                />
               </span>
-              <span class="brand-name">The Green Builders</span>
+              <span class="sr-only">The Green Builders</span>
             </a>
             <p class="footer-tagline" data-i18n="footer.tagline">
               Aapke Sapno Ka Ghar, Hamari Zimmedari — Your Dream Home, Our Responsibility.
