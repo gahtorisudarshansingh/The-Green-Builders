@@ -1,0 +1,1356 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>The Green Builders | Home Construction, 3D Design and Interiors in Jalandhar</title>
+    <meta
+      name="description"
+      content="Aapke Sapno Ka Ghar, Hamari Zimmedari. Trusted home construction, architectural planning, 3D modelling, civil structure, and interiors in Jalandhar starting at Rs 1,450/sq ft."
+    />
+    <meta property="og:title" content="The Green Builders | Home Construction, 3D Design and Interiors in Jalandhar" />
+    <meta
+      property="og:description"
+      content="Planning, 3D modelling, interiors, civil structure, and complete home construction in Jalandhar, Punjab. Starting at Rs 1,450 per sq ft."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="The Green Builders" />
+    <meta property="og:image" content="/render-elevation-01.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="The Green Builders | Home Construction, 3D Design and Interiors in Jalandhar" />
+    <meta
+      name="twitter:description"
+      content="Planning, 3D modelling, interiors and civil construction delivered by The Green Builders in Jalandhar. Starting at Rs 1,450/sq ft."
+    />
+    <meta name="twitter:image" content="/render-elevation-01.jpg" />
+    <link rel="icon" type="image/png" href="/logo.png" />
+
+    <!-- Google Fonts: Instrument Sans + Gurmukhi & Devanagari fallbacks -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=Noto+Sans+Devanagari:wght@400;500;600&family=Noto+Sans+Gurmukhi:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Main stylesheet -->
+    <link rel="stylesheet" href="/src/styles.css" />
+
+    <!-- Allowed external scripts: <model-viewer> CDN & Lucide icons CDN -->
+    <script
+      type="module"
+      src="https://ajax.googleapis.com/ajax/libs/model-viewer/3.5.0/model-viewer.min.js"
+    ></script>
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js" defer></script>
+
+    <!-- JSON-LD LocalBusiness Schema (aggregateRating omitted until real data is enabled in CONFIG) -->
+    <script id="localbusiness-schema" type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "HomeAndConstructionBusiness",
+        "name": "The Green Builders",
+        "description": "Home construction, architectural planning, 3D modelling, civil structure, and interior design services in Jalandhar, Punjab.",
+        "image": "/render-elevation-01.jpg",
+        "logo": "/logo.png",
+        "telephone": "+91 75279 74172",
+        "priceRange": "From Rs 1,450 per sq ft",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "45, Janta Colony Market, near Maqsudan",
+          "addressLocality": "Jalandhar",
+          "addressRegion": "Punjab",
+          "addressCountry": "IN"
+        },
+        "areaServed": {
+          "@type": "City",
+          "name": "Jalandhar"
+        },
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "Construction & Design Services",
+          "itemListElement": [
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Architectural Planning" } },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "3D Modelling & Walkthroughs" } },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Home Interiors" } },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Civil Structure Construction" } },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Turnkey Home Construction" } }
+          ]
+        }
+      }
+    </script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <!-- ================================================================
+         COMPACT STICKY GLASS NAVBAR (appears after hero leaves viewport)
+         ================================================================ -->
+    <header id="sticky-nav" class="sticky-nav" aria-label="Primary navigation">
+      <div class="sticky-nav__inner container">
+        <a href="#top" class="brand-lockup brand-lockup--sticky">
+          <span class="brand-emblem">
+            <img src="/logo.png" alt="The Green Builders logo" width="34" height="34" />
+          </span>
+          <span class="brand-name">The Green Builders</span>
+        </a>
+
+        <nav class="sticky-nav__links" aria-label="Section links">
+          <a href="#services" data-nav="services" data-i18n="nav.services">Services</a>
+          <a href="#showcase" data-nav="showcase" data-i18n="nav.showcase">3D Showcase</a>
+          <a href="#projects" data-nav="projects" data-i18n="nav.projects">Projects</a>
+          <a href="#reviews" data-nav="reviews" data-i18n="nav.reviews">Reviews</a>
+          <a href="#team" data-nav="team" data-i18n="nav.team">Team</a>
+          <a href="#contact" data-nav="contact" data-i18n="nav.contact">Contact</a>
+        </nav>
+
+        <div class="sticky-nav__actions">
+          <div class="lang-switch lang-switch--light" role="group" aria-label="Language switcher">
+            <button type="button" class="lang-btn" data-lang="en" aria-pressed="true">EN</button>
+            <button type="button" class="lang-btn" data-lang="hi" aria-pressed="false">हिं</button>
+            <button type="button" class="lang-btn" data-lang="pa" aria-pressed="false">ਪੰ</button>
+          </div>
+          <a href="#contact" class="btn-pill btn-pill--green sticky-cta" data-magnetic data-i18n="hero.cta">
+            Get Free Quote
+          </a>
+          <button
+            type="button"
+            id="mobile-menu-btn"
+            class="mobile-menu-btn"
+            aria-label="Open navigation menu"
+            aria-expanded="false"
+            aria-controls="mobile-drawer"
+          >
+            <i data-lucide="menu" aria-hidden="true"></i>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobile-drawer" class="mobile-drawer" aria-hidden="true">
+      <div class="mobile-drawer__backdrop" data-close-drawer></div>
+      <div class="mobile-drawer__panel" role="dialog" aria-modal="true" aria-label="Site navigation">
+        <div class="mobile-drawer__head">
+          <a href="#top" class="brand-lockup brand-lockup--sticky" data-close-drawer>
+            <span class="brand-emblem">
+              <img src="/logo.png" alt="The Green Builders logo" width="32" height="32" />
+            </span>
+            <span class="brand-name">The Green Builders</span>
+          </a>
+          <button type="button" class="icon-close-btn" data-close-drawer aria-label="Close menu">
+            <i data-lucide="x" aria-hidden="true"></i>
+          </button>
+        </div>
+
+        <nav class="mobile-drawer__links" aria-label="Mobile section navigation">
+          <a href="#services" data-close-drawer data-i18n="nav.services">Services</a>
+          <a href="#showcase" data-close-drawer data-i18n="nav.showcase">3D Showcase</a>
+          <a href="#projects" data-close-drawer data-i18n="nav.projects">Projects</a>
+          <a href="#floor-plans" data-close-drawer data-i18n="nav.floorPlans">Floor Plans</a>
+          <a href="#estimator" data-close-drawer data-i18n="nav.estimator">Cost Estimator</a>
+          <a href="#reviews" data-close-drawer data-i18n="nav.reviews">Reviews</a>
+          <a href="#team" data-close-drawer data-i18n="nav.team">Team</a>
+          <a href="#contact" data-close-drawer data-i18n="nav.contact">Contact</a>
+        </nav>
+
+        <div class="mobile-drawer__footer">
+          <div class="lang-switch lang-switch--light" role="group" aria-label="Language switcher">
+            <button type="button" class="lang-btn" data-lang="en" aria-pressed="true">EN</button>
+            <button type="button" class="lang-btn" data-lang="hi" aria-pressed="false">हिं</button>
+            <button type="button" class="lang-btn" data-lang="pa" aria-pressed="false">ਪੰ</button>
+          </div>
+          <a href="tel:+917527974172" class="mobile-drawer__phone">
+            <i data-lucide="phone" aria-hidden="true"></i>
+            <span>+91 75279 74172</span>
+          </a>
+          <a href="#contact" class="btn-pill btn-pill--green mobile-drawer__cta" data-close-drawer data-i18n="hero.cta">
+            Get Free Quote
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- ================================================================
+         HERO SECTION: MORNING / NIGHT FOG (RAW WEBGL2 + SINGLE CLOCK)
+         ================================================================ -->
+    <section id="top" class="hero" aria-label="The Green Builders Hero">
+      <!-- Layer A: Still dual pure-CSS skies (blurred, no images) -->
+      <div class="sky" aria-hidden="true">
+        <div class="sky-morning">
+          <div class="sky-sun"></div>
+        </div>
+        <div class="sky-night">
+          <div class="stars" id="hero-stars"></div>
+        </div>
+      </div>
+
+      <!-- Layer B: Moving house cutout (Y-axis only via --sink) -->
+      <div class="home" aria-hidden="true">
+        <img
+          id="hero-house-img"
+          src="/house-cutout.png"
+          alt="Modern two-storey residence designed and built by The Green Builders"
+          fetchpriority="high"
+        />
+        <div class="home-night-tint"></div>
+      </div>
+
+      <!-- Layer C: Tilt-shift atmospheric softening -->
+      <div class="tilt" aria-hidden="true"></div>
+
+      <!-- Layer D: Raw WebGL2 live fog shader canvas (+ CSS fallback) -->
+      <canvas id="fog" aria-hidden="true"></canvas>
+      <div class="fog-fallback" id="fog-fallback" aria-hidden="true"></div>
+
+      <!-- Layer E: Hero UI above the fog -->
+      <div class="ui">
+        <div class="hero-bar">
+          <a href="#top" class="hero-brand" aria-label="The Green Builders Home">
+            <span class="hero-brand__mark">
+              <img src="/logo.png" alt="The Green Builders emblem" />
+            </span>
+            <span class="hero-brand__wordmark">The Green Builders</span>
+          </a>
+
+          <nav class="hero-nav" aria-label="Hero navigation">
+            <a href="#services" data-i18n="nav.services">Services</a>
+            <a href="#showcase" data-i18n="nav.showcase">3D Showcase</a>
+            <a href="#projects" data-i18n="nav.projects">Projects</a>
+            <a href="#reviews" data-i18n="nav.reviews">Reviews</a>
+            <a href="#team" data-i18n="nav.team">Team</a>
+            <a href="#contact" data-i18n="nav.contact">Contact</a>
+          </nav>
+
+          <div class="hero-right">
+            <a href="tel:+917527974172" class="hero-phone">+91 75279 74172</a>
+            <a href="#contact" class="hero-cta" data-magnetic data-i18n="hero.cta">Get Free Quote</a>
+            <div class="lang-switch lang-switch--hero" role="group" aria-label="Language switcher">
+              <button type="button" class="lang-btn" data-lang="en" aria-pressed="true">EN</button>
+              <button type="button" class="lang-btn" data-lang="hi" aria-pressed="false">हिं</button>
+              <button type="button" class="lang-btn" data-lang="pa" aria-pressed="false">ਪੰ</button>
+            </div>
+            <button
+              type="button"
+              id="hero-mobile-menu-btn"
+              class="hero-mobile-menu-btn"
+              aria-label="Open menu"
+              aria-controls="mobile-drawer"
+            >
+              <i data-lucide="menu" aria-hidden="true"></i>
+            </button>
+          </div>
+        </div>
+
+        <div class="hero-headline-wrap">
+          <h1 class="hero-headline">
+            <span class="hl-line1" data-i18n="hero.line1">Aapke Sapno Ka Ghar,</span>
+            <span class="hl-line2">
+              <span class="hl-hamari" data-i18n="hero.line2a">Hamari</span>
+              <span data-i18n="hero.line2b">Zimmedari</span>
+            </span>
+          </h1>
+        </div>
+
+        <div class="hero-dock">
+          <div class="time-toggle" role="group" aria-label="Time of day">
+            <button
+              type="button"
+              id="btn-morning"
+              class="toggle-btn toggle-btn--morning"
+              aria-pressed="false"
+            >
+              <span class="toggle-btn__title" data-i18n="hero.morning">Morning</span>
+              <span class="toggle-btn__sub" data-i18n="hero.startingAt">From Rs 1,450 / sq ft</span>
+            </button>
+            <button
+              type="button"
+              id="btn-night"
+              class="toggle-btn toggle-btn--night"
+              aria-pressed="true"
+            >
+              <span class="toggle-btn__title" data-i18n="hero.night">Night</span>
+              <span class="toggle-btn__sub" data-i18n="hero.startingAt">From Rs 1,450 / sq ft</span>
+            </button>
+          </div>
+
+          <p class="hero-caption">
+            <span data-i18n="hero.caption1">Planning, 3D modelling, interiors and civil construction,</span><br class="hero-caption-br" />
+            <span data-i18n="hero.caption2">delivered by The Green Builders in Jalandhar.</span>
+          </p>
+
+          <a href="#services" class="hero-scroll" aria-label="Scroll to services">
+            <span data-i18n="hero.scroll">Scroll</span>
+            <i data-lucide="chevron-down" aria-hidden="true"></i>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <main id="main-content">
+      <!-- ================================================================
+           4.1 SERVICES & CURRENT OFFER + PARALLAX STATS STRIP
+           ================================================================ -->
+      <section id="services" class="section section--light">
+        <div class="container">
+          <div class="section-head reveal">
+            <p class="section-kicker" data-i18n="services.kicker">End-to-End Home Building · Jalandhar</p>
+            <h2 class="section-title" data-i18n="services.title">
+              From first sketch to final handover, under one roof
+            </h2>
+            <p class="section-lead" data-i18n="services.lead">
+              Every structural detail, architectural layout, 3D elevation, and interior finish is managed directly by our local team so your family stays stress-free.
+            </p>
+          </div>
+
+          <div class="services-bento">
+            <!-- 5 Service Cards rendered cleanly in HTML for SEO & instant availability -->
+            <article class="service-card reveal">
+              <div class="service-card__top">
+                <span class="service-card__index">01</span>
+                <span class="service-card__icon"><i data-lucide="compass" aria-hidden="true"></i></span>
+              </div>
+              <h3 class="service-card__title" data-i18n="services.items.0.title">Planning</h3>
+              <p class="service-card__desc" data-i18n="services.items.0.desc">
+                Vastu-friendly 2D floor plans, structural drawings, and municipal submission layouts tailored to your plot dimensions.
+              </p>
+            </article>
+
+            <article class="service-card reveal">
+              <div class="service-card__top">
+                <span class="service-card__index">02</span>
+                <span class="service-card__icon"><i data-lucide="box" aria-hidden="true"></i></span>
+              </div>
+              <h3 class="service-card__title" data-i18n="services.items.1.title">3D Modelling</h3>
+              <p class="service-card__desc" data-i18n="services.items.1.desc">
+                Photorealistic exterior elevations and interactive 3D walkthroughs so you approve every corner before construction begins.
+              </p>
+            </article>
+
+            <article class="service-card reveal">
+              <div class="service-card__top">
+                <span class="service-card__index">03</span>
+                <span class="service-card__icon"><i data-lucide="sofa" aria-hidden="true"></i></span>
+              </div>
+              <h3 class="service-card__title" data-i18n="services.items.2.title">Interiors</h3>
+              <p class="service-card__desc" data-i18n="services.items.2.desc">
+                Modular kitchens, marble and vitrified flooring, false ceilings, wardrobes, and warm lighting crafted for everyday comfort.
+              </p>
+            </article>
+
+            <article class="service-card reveal">
+              <div class="service-card__top">
+                <span class="service-card__index">04</span>
+                <span class="service-card__icon"><i data-lucide="layers" aria-hidden="true"></i></span>
+              </div>
+              <h3 class="service-card__title" data-i18n="services.items.3.title">Civil Structure</h3>
+              <p class="service-card__desc" data-i18n="services.items.3.desc">
+                Earthquake-resistant RCC framing, certified steel and cement grades, waterproofing, and disciplined site supervision.
+              </p>
+            </article>
+
+            <article class="service-card reveal">
+              <div class="service-card__top">
+                <span class="service-card__index">05</span>
+                <span class="service-card__icon"><i data-lucide="home" aria-hidden="true"></i></span>
+              </div>
+              <h3 class="service-card__title" data-i18n="services.items.4.title">Home Construction</h3>
+              <p class="service-card__desc" data-i18n="services.items.4.desc">
+                Complete turnkey home building with transparent per-sq-ft rates, stage-wise milestones, and clear material specifications.
+              </p>
+            </article>
+
+            <!-- Featured Current Offer Card with /poster.jpg -->
+            <article class="offer-card reveal">
+              <div class="offer-card__media">
+                <img
+                  src="/poster.jpg"
+                  alt="The Green Builders Current Offer — Home construction starting at Rs 1,450 per sq ft in Jalandhar"
+                  loading="lazy"
+                />
+              </div>
+              <div class="offer-card__body">
+                <p class="offer-card__meta" data-i18n="services.offerMeta">Current Offer · Turnkey Construction</p>
+                <h3 class="offer-card__title" data-i18n="services.offerTitle">Starting at Rs 1,450 / sq ft</h3>
+                <p class="offer-card__copy" data-i18n="services.offerCopy">
+                  Includes planning consultation, clear material schedule, and on-site engineering supervision across Jalandhar.
+                </p>
+                <a
+                  href="https://wa.me/917527974172?text=Hi%20The%20Green%20Builders%2C%20I%20would%20like%20to%20enquire%20about%20the%20Rs%201%2C450%2Fsq%20ft%20home%20construction%20offer."
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn-pill btn-pill--green"
+                  data-magnetic
+                >
+                  <i data-lucide="message-circle" aria-hidden="true"></i>
+                  <span data-i18n="services.offerCta">Enquire on WhatsApp</span>
+                </a>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <!-- Animated Stat Counters Strip with Subtle Parallax -->
+        <div class="stats-strip" id="stats-strip">
+          <div class="stats-strip__bg" id="stats-parallax-bg" aria-hidden="true"></div>
+          <div class="container">
+            <div class="stats-grid" id="stats-grid">
+              <!-- Populated from CONFIG.stats -->
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================================================================
+           4.2 3D SHOWCASE (<model-viewer>)
+           ================================================================ -->
+      <section id="showcase" class="section section--tinted">
+        <div class="container">
+          <div class="section-head section-head--split reveal">
+            <div>
+              <p class="section-kicker" data-i18n="showcase.kicker">Sample 3D Walkthrough · Interactive Preview</p>
+              <h2 class="section-title" data-i18n="showcase.title">Walk around your future home in 3D</h2>
+              <p class="section-lead" data-i18n="showcase.lead">
+                Inspect exterior elevations and interior room layouts from every angle before a single brick is laid.
+              </p>
+            </div>
+
+            <div class="segmented-tabs" role="tablist" aria-label="Sample 3D Walkthrough models">
+              <button
+                type="button"
+                role="tab"
+                id="tab-model-house"
+                class="seg-tab is-active"
+                aria-selected="true"
+                data-model-key="house"
+                data-i18n="showcase.tabHouse"
+              >
+                Sample House Model
+              </button>
+              <button
+                type="button"
+                role="tab"
+                id="tab-model-interior"
+                class="seg-tab"
+                aria-selected="false"
+                data-model-key="interior"
+                data-i18n="showcase.tabInterior"
+              >
+                Sample Interior Model
+              </button>
+            </div>
+          </div>
+
+          <div class="viewer-shell reveal" id="viewer-shell">
+            <div class="viewer-topbar">
+              <div class="viewer-topbar__meta">
+                <strong id="viewer-model-label" data-i18n="showcase.sampleLabel">Sample 3D Walkthrough</strong>
+                <span aria-hidden="true">·</span>
+                <span id="viewer-model-name">Sample House Model</span>
+              </div>
+              <div class="viewer-topbar__controls">
+                <button type="button" id="viewer-reset-btn" class="viewer-tool-btn" aria-label="Reset camera view">
+                  <i data-lucide="rotate-ccw" aria-hidden="true"></i>
+                  <span data-i18n="showcase.reset">Reset View</span>
+                </button>
+                <button type="button" id="viewer-fullscreen-btn" class="viewer-tool-btn" aria-label="Toggle fullscreen">
+                  <i data-lucide="maximize-2" aria-hidden="true"></i>
+                  <span data-i18n="showcase.fullscreen">Fullscreen</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="viewer-stage">
+              <model-viewer
+                id="tgb-model-viewer"
+                src="/models/casa_di_abitazione.glb"
+                poster="/render-elevation-01.jpg"
+                alt="Interactive Sample 3D House Model by The Green Builders"
+                camera-controls
+                auto-rotate
+                auto-rotate-delay="1200"
+                rotation-per-second="18deg"
+                shadow-intensity="1"
+                shadow-softness="0.85"
+                exposure="1.05"
+                environment-image="neutral"
+                ar
+                ar-modes="webxr scene-viewer quick-look"
+                interaction-prompt="none"
+              >
+                <div class="viewer-progress" slot="progress-bar">
+                  <div class="viewer-progress__track">
+                    <div class="viewer-progress__fill" id="viewer-progress-fill"></div>
+                  </div>
+                </div>
+                <button slot="ar-button" class="viewer-ar-btn">
+                  <i data-lucide="smartphone" aria-hidden="true"></i>
+                  <span data-i18n="showcase.arBtn">View in your space (AR)</span>
+                </button>
+              </model-viewer>
+
+              <!-- Friendly Fallback if WebGL or GLB fails -->
+              <div class="viewer-fallback" id="viewer-fallback" hidden>
+                <img
+                  id="viewer-fallback-img"
+                  src="/render-elevation-01.jpg"
+                  alt="3D architectural elevation preview"
+                />
+                <div class="viewer-fallback__content">
+                  <h3 data-i18n="showcase.fallbackTitle">Interactive 3D Preview Unavailable</h3>
+                  <p data-i18n="showcase.fallbackCopy">
+                    Your browser could not load WebGL or the 3D model file. Here is our architectural elevation render instead — contact us on WhatsApp for a live 3D walkthrough session.
+                  </p>
+                  <a href="#contact" class="btn-pill btn-pill--green" data-i18n="showcase.fallbackCta">
+                    Book a 3D Walkthrough
+                  </a>
+                </div>
+              </div>
+
+              <div class="viewer-hint" aria-hidden="true">
+                <i data-lucide="move-3d" aria-hidden="true"></i>
+                <span data-i18n="showcase.hint">Drag to rotate, scroll to zoom</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================================================================
+           4.3 PROJECTS GALLERY + LIGHTBOX + BEFORE/AFTER SLIDER
+           ================================================================ -->
+      <section id="projects" class="section section--light">
+        <div class="container">
+          <div class="section-head section-head--split reveal">
+            <div>
+              <p class="section-kicker" data-i18n="projects.kicker">Selected Work · Jalandhar &amp; Nearby</p>
+              <h2 class="section-title" data-i18n="projects.title">Homes, elevations, and interiors we craft</h2>
+              <p class="section-lead" data-i18n="projects.lead">
+                Browse completed residences, multi-storey apartments, interior finishes, and active civil sites. Click any image to inspect full screen.
+              </p>
+            </div>
+
+            <div class="segmented-tabs segmented-tabs--wrap" id="project-filters" role="group" aria-label="Filter projects">
+              <button type="button" class="seg-tab is-active" data-filter="all" aria-pressed="true" data-i18n="projects.filters.all">All</button>
+              <button type="button" class="seg-tab" data-filter="houses" aria-pressed="false" data-i18n="projects.filters.houses">Houses</button>
+              <button type="button" class="seg-tab" data-filter="apartments" aria-pressed="false" data-i18n="projects.filters.apartments">Apartments</button>
+              <button type="button" class="seg-tab" data-filter="interiors" aria-pressed="false" data-i18n="projects.filters.interiors">Interiors</button>
+              <button type="button" class="seg-tab" data-filter="construction" aria-pressed="false" data-i18n="projects.filters.construction">Under Construction</button>
+            </div>
+          </div>
+
+          <!-- Masonry Gallery populated from CONFIG.projects -->
+          <div class="masonry-grid" id="projects-gallery" aria-live="polite"></div>
+
+          <!-- Before / After Drag Comparison Slider -->
+          <div class="ba-wrapper reveal">
+            <div class="ba-header">
+              <div>
+                <p class="section-kicker" data-i18n="projects.baKicker">Site Transformation</p>
+                <h3 class="ba-title" data-i18n="projects.baTitle">From RCC foundation columns to finished elevation</h3>
+              </div>
+              <p class="ba-hint" data-i18n="projects.baHint">Drag the handle or use arrow keys to compare</p>
+            </div>
+
+            <div class="ba-slider" id="ba-slider" style="--split: 50%;">
+              <img
+                class="ba-img ba-img--after"
+                src="/project-facade-01.jpg"
+                alt="Completed modern two-storey house elevation by The Green Builders"
+                loading="lazy"
+                draggable="false"
+              />
+              <div class="ba-before-clip" id="ba-before-clip">
+                <img
+                  class="ba-img ba-img--before"
+                  src="/construction-01.jpg"
+                  alt="RCC foundation columns under construction on site in Jalandhar"
+                  loading="lazy"
+                  draggable="false"
+                />
+              </div>
+
+              <span class="ba-label ba-label--before" data-i18n="projects.baBefore">Under Construction</span>
+              <span class="ba-label ba-label--after" data-i18n="projects.baAfter">Completed Elevation</span>
+
+              <div class="ba-divider" aria-hidden="true">
+                <div class="ba-handle">
+                  <i data-lucide="chevrons-left-right" aria-hidden="true"></i>
+                </div>
+              </div>
+
+              <input
+                type="range"
+                id="ba-range"
+                class="ba-range"
+                min="5"
+                max="95"
+                value="50"
+                aria-label="Compare construction stage with completed facade"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================================================================
+           4.4 INTERACTIVE FLOOR PLANS (ZOOM & PAN)
+           ================================================================ -->
+      <section id="floor-plans" class="section section--tinted">
+        <div class="container">
+          <div class="section-head section-head--split reveal">
+            <div>
+              <p class="section-kicker" data-i18n="plans.kicker">Space Planning · 3D Cutaway Layouts</p>
+              <h2 class="section-title" data-i18n="plans.title">Explore sample floor plans in detail</h2>
+              <p class="section-lead" data-i18n="plans.lead">
+                Zoom and pan across Ground and First Floor layouts designed for natural daylight, cross-ventilation, and practical Indian family living.
+              </p>
+            </div>
+
+            <div class="segmented-tabs" role="tablist" aria-label="Floor plan selector">
+              <button
+                type="button"
+                role="tab"
+                class="seg-tab is-active"
+                aria-selected="true"
+                data-plan="ground"
+                data-i18n="plans.ground"
+              >
+                Ground Floor
+              </button>
+              <button
+                type="button"
+                role="tab"
+                class="seg-tab"
+                aria-selected="false"
+                data-plan="first"
+                data-i18n="plans.first"
+              >
+                First Floor
+              </button>
+            </div>
+          </div>
+
+          <div class="plans-layout reveal">
+            <div class="plan-viewer">
+              <div class="plan-toolbar">
+                <span class="plan-toolbar__info" id="plan-zoom-label">100%</span>
+                <div class="plan-toolbar__btns">
+                  <button type="button" id="plan-zoom-out" class="viewer-tool-btn" aria-label="Zoom out floor plan">
+                    <i data-lucide="zoom-out" aria-hidden="true"></i>
+                  </button>
+                  <button type="button" id="plan-zoom-in" class="viewer-tool-btn" aria-label="Zoom in floor plan">
+                    <i data-lucide="zoom-in" aria-hidden="true"></i>
+                  </button>
+                  <button type="button" id="plan-zoom-reset" class="viewer-tool-btn" aria-label="Reset zoom and pan">
+                    <i data-lucide="maximize" aria-hidden="true"></i>
+                    <span data-i18n="plans.reset">Reset</span>
+                  </button>
+                </div>
+              </div>
+
+              <div class="plan-viewport" id="plan-viewport" tabindex="0" aria-label="Zoomable floor plan canvas">
+                <img
+                  id="plan-image"
+                  src="/plan-ground-01.jpg"
+                  alt="Ground Floor 3D architectural floor plan showing living area, 1 bedroom, bath, kitchen, and staircase"
+                  draggable="false"
+                />
+              </div>
+
+              <p class="plan-caption" data-i18n="plans.panHint">
+                Use zoom controls and drag to inspect room proportions and circulation.
+              </p>
+            </div>
+
+            <aside class="plan-sidebar">
+              <h3 class="plan-sidebar__title" id="plan-title" data-i18n="plans.ground">Ground Floor</h3>
+              <p class="plan-sidebar__desc" id="plan-desc">
+                Practical ground-level layout with welcoming living room, accessible bedroom, kitchen, and dedicated staircase.
+              </p>
+
+              <ul class="room-list" id="plan-room-list">
+                <!-- Populated dynamically by floor plan toggle -->
+              </ul>
+
+              <div class="plan-alt-views">
+                <p class="plan-alt-views__label" data-i18n="plans.extraViews">More sample layouts</p>
+                <div class="plan-thumbs" id="plan-thumbs">
+                  <button type="button" class="plan-thumb is-active" data-plan-thumb="ground" aria-label="Ground Floor isometric view">
+                    <img src="/plan-ground-01.jpg" alt="Ground floor isometric plan" loading="lazy" />
+                  </button>
+                  <button type="button" class="plan-thumb" data-plan-thumb="groundTop" aria-label="Ground Floor top-down view">
+                    <img src="/assets/aistudio/plan-first-03_46c0fa42.jpeg" alt="Ground floor orthographic top view" loading="lazy" />
+                  </button>
+                  <button type="button" class="plan-thumb" data-plan-thumb="first" aria-label="First Floor 2-bedroom view">
+                    <img src="/plan-first-01.jpg" alt="First floor 2 bedroom plan" loading="lazy" />
+                  </button>
+                  <button type="button" class="plan-thumb" data-plan-thumb="apartment" aria-label="Compact apartment layout view">
+                    <img src="/assets/aistudio/plan-first-01_e253e991.jpeg" alt="Compact modern apartment layout" loading="lazy" />
+                  </button>
+                </div>
+              </div>
+
+              <a
+                href="#contact"
+                class="btn-pill btn-pill--green plan-cta"
+                id="request-custom-plan-btn"
+                data-magnetic
+                data-i18n="plans.cta"
+              >
+                Request a custom plan
+              </a>
+            </aside>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================================================================
+           4.5 INTERACTIVE COST ESTIMATOR
+           ================================================================ -->
+      <section id="estimator" class="section section--light">
+        <div class="container">
+          <div class="section-head reveal">
+            <p class="section-kicker" data-i18n="estimator.kicker">Transparent Budgeting</p>
+            <h2 class="section-title" data-i18n="estimator.title">Estimate your home construction cost</h2>
+            <p class="section-lead" data-i18n="estimator.lead">
+              Adjust your plot area, number of floors, finish package, and optional upgrades to see an instant cost range and stage-wise split.
+            </p>
+          </div>
+
+          <div class="estimator-grid reveal">
+            <!-- Left Controls -->
+            <div class="estimator-controls">
+              <div class="est-field">
+                <div class="est-field__head">
+                  <label for="est-area-range" data-i18n="estimator.plotArea">Plot / Built-up Area per Floor</label>
+                  <div class="est-number-wrap">
+                    <input
+                      type="number"
+                      id="est-area-input"
+                      min="400"
+                      max="10000"
+                      step="50"
+                      value="1500"
+                      aria-label="Plot area in square feet"
+                    />
+                    <span>sq ft</span>
+                  </div>
+                </div>
+                <input
+                  type="range"
+                  id="est-area-range"
+                  class="range-slider"
+                  min="400"
+                  max="6000"
+                  step="50"
+                  value="1500"
+                />
+                <div class="est-range-ticks">
+                  <span>400 sq ft</span>
+                  <span>1,500 sq ft</span>
+                  <span>3,000 sq ft</span>
+                  <span>6,000 sq ft</span>
+                </div>
+              </div>
+
+              <div class="est-field">
+                <span class="est-field__label" data-i18n="estimator.floors">Number of Floors</span>
+                <div class="floor-pills" role="group" aria-label="Number of floors">
+                  <button type="button" class="choice-btn" data-floors="1" aria-pressed="false">1 Floor (G)</button>
+                  <button type="button" class="choice-btn is-active" data-floors="2" aria-pressed="true">2 Floors (G+1)</button>
+                  <button type="button" class="choice-btn" data-floors="3" aria-pressed="false">3 Floors (G+2)</button>
+                  <button type="button" class="choice-btn" data-floors="4" aria-pressed="false">4 Floors (G+3)</button>
+                </div>
+              </div>
+
+              <div class="est-field">
+                <span class="est-field__label" data-i18n="estimator.finish">Finish Level</span>
+                <div class="finish-cards" id="finish-cards" role="group" aria-label="Finish level">
+                  <!-- Populated from CONFIG.estimator.rates -->
+                </div>
+              </div>
+
+              <div class="est-toggles">
+                <label class="switch-row" for="est-interiors">
+                  <div>
+                    <strong data-i18n="estimator.interiors">Include Interiors Package</strong>
+                    <span id="est-interiors-sub">Modular kitchen, wardrobes &amp; false ceiling</span>
+                  </div>
+                  <input type="checkbox" id="est-interiors" class="toggle-input" />
+                  <span class="toggle-track" aria-hidden="true"></span>
+                </label>
+
+                <label class="switch-row" for="est-3d">
+                  <div>
+                    <strong data-i18n="estimator.design3d">Include 3D Elevation &amp; Walkthrough</strong>
+                    <span id="est-3d-sub">Photorealistic exterior &amp; room visualization</span>
+                  </div>
+                  <input type="checkbox" id="est-3d" class="toggle-input" checked />
+                  <span class="toggle-track" aria-hidden="true"></span>
+                </label>
+              </div>
+            </div>
+
+            <!-- Right Live Output & Breakdown Chart -->
+            <div class="estimator-summary">
+              <div class="est-result-head">
+                <p class="est-result-label" data-i18n="estimator.estimatedRange">Estimated Construction Range</p>
+                <div class="est-result-value" id="est-range-output">Rs 40.0L – Rs 47.0L</div>
+                <p class="est-result-meta" id="est-meta-output">
+                  Total built-up: 3,000 sq ft · Standard Package (Rs 1,450/sq ft)
+                </p>
+              </div>
+
+              <div class="est-breakdown">
+                <h3 class="est-breakdown__title" data-i18n="estimator.breakdownTitle">Approximate Cost Split</h3>
+                <div class="breakdown-bars" id="est-breakdown-bars">
+                  <!-- Animated horizontal breakdown bars -->
+                </div>
+              </div>
+
+              <p class="est-disclaimer" data-i18n="estimator.disclaimer">
+                Indicative estimate; final quote after site visit.
+              </p>
+
+              <a
+                id="est-whatsapp-btn"
+                href="#"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn-pill btn-pill--green est-wa-cta"
+                data-magnetic
+              >
+                <i data-lucide="message-circle" aria-hidden="true"></i>
+                <span data-i18n="estimator.whatsappCta">Send this estimate on WhatsApp</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================================================================
+           4.6 CONSTRUCTION PROCESS TIMELINE
+           ================================================================ -->
+      <section id="process" class="section section--tinted">
+        <div class="container">
+          <div class="section-head reveal">
+            <p class="section-kicker" data-i18n="process.kicker">How We Build</p>
+            <h2 class="section-title" data-i18n="process.title">Six clear stages from plot to housewarming</h2>
+            <p class="section-lead" data-i18n="process.lead">
+              Every stage has defined milestones, site updates on WhatsApp, and transparent approvals before moving forward.
+            </p>
+          </div>
+
+          <div class="process-layout">
+            <div class="timeline" id="process-timeline">
+              <div class="timeline__rail" aria-hidden="true">
+                <div class="timeline__progress" id="timeline-progress"></div>
+              </div>
+
+              <ol class="timeline__list">
+                <li class="timeline-step reveal">
+                  <span class="timeline-step__node">01</span>
+                  <div class="timeline-step__content">
+                    <h3 data-i18n="process.steps.0.title">Consultation</h3>
+                    <p data-i18n="process.steps.0.desc">
+                      We inspect your plot in Jalandhar, understand your family's room requirements, budget comfort, and timeline expectations.
+                    </p>
+                  </div>
+                </li>
+                <li class="timeline-step reveal">
+                  <span class="timeline-step__node">02</span>
+                  <div class="timeline-step__content">
+                    <h3 data-i18n="process.steps.1.title">Planning and 3D Design</h3>
+                    <p data-i18n="process.steps.1.desc">
+                      Our architect drafts practical floor plans and photorealistic 3D elevations so you can refine every detail early.
+                    </p>
+                  </div>
+                </li>
+                <li class="timeline-step reveal">
+                  <span class="timeline-step__node">03</span>
+                  <div class="timeline-step__content">
+                    <h3 data-i18n="process.steps.2.title">Approvals and Estimate</h3>
+                    <p data-i18n="process.steps.2.desc">
+                      You receive a clear written specification of cement, steel, plumbing, and finishing brands with a stage-wise payment schedule.
+                    </p>
+                  </div>
+                </li>
+                <li class="timeline-step reveal">
+                  <span class="timeline-step__node">04</span>
+                  <div class="timeline-step__content">
+                    <h3 data-i18n="process.steps.3.title">Foundation and Structure</h3>
+                    <p data-i18n="process.steps.3.desc">
+                      Excavation, anti-termite treatment, RCC columns, beams, brickwork, and curing supervised daily by our civil engineer.
+                    </p>
+                  </div>
+                </li>
+                <li class="timeline-step reveal">
+                  <span class="timeline-step__node">05</span>
+                  <div class="timeline-step__content">
+                    <h3 data-i18n="process.steps.4.title">Finishing and Interiors</h3>
+                    <p data-i18n="process.steps.4.desc">
+                      Electrical and plumbing concealed work, marble or tile laying, designer doors, woodwork, modular kitchen, and painting.
+                    </p>
+                  </div>
+                </li>
+                <li class="timeline-step reveal">
+                  <span class="timeline-step__node">06</span>
+                  <div class="timeline-step__content">
+                    <h3 data-i18n="process.steps.5.title">Handover</h3>
+                    <p data-i18n="process.steps.5.desc">
+                      Final joint walkthrough checklist, cleaning, and key handover so your family moves in with confidence.
+                    </p>
+                  </div>
+                </li>
+              </ol>
+            </div>
+
+            <aside class="process-visual reveal">
+              <div class="process-visual__sticky">
+                <figure class="process-photo-card">
+                  <img
+                    src="/construction-01.jpg"
+                    alt="Active RCC column construction on site by The Green Builders in Jalandhar"
+                    loading="lazy"
+                  />
+                  <figcaption>
+                    <strong data-i18n="process.photoTitle">On-Site Structural Discipline</strong>
+                    <span data-i18n="process.photoDesc">
+                      Daily supervisor checks from foundation columns through plastering and final handover.
+                    </span>
+                  </figcaption>
+                </figure>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================================================================
+           4.7 CLIENT REVIEWS (SUMMARY + FEATURED + SNAP CAROUSEL)
+           ================================================================ -->
+      <section id="reviews" class="section section--light">
+        <div class="container">
+          <div class="section-head reveal">
+            <p class="section-kicker" data-i18n="reviews.kicker">Homeowner Stories</p>
+            <h2 class="section-title" data-i18n="reviews.title">What our clients say</h2>
+            <p class="section-lead" data-i18n="reviews.lead">
+              Building a family home is a once-in-a-lifetime milestone. Here is what homeowners across Jalandhar highlight about working with us.
+            </p>
+          </div>
+
+          <div class="reviews-top-grid reveal">
+            <!-- Rating Summary Card (populated from CONFIG.reviews) -->
+            <div class="rating-summary" id="rating-summary"></div>
+
+            <!-- Featured Review of the Month Card -->
+            <article class="featured-review" id="featured-review"></article>
+          </div>
+
+          <!-- Horizontally scrollable, drag-and-swipe snap carousel -->
+          <div class="reviews-carousel-wrap reveal">
+            <div class="carousel-controls">
+              <div class="carousel-dots" id="reviews-dots" role="tablist" aria-label="Review slides"></div>
+              <div class="carousel-arrows">
+                <button type="button" id="reviews-prev" class="circle-arrow-btn" aria-label="Previous review">
+                  <i data-lucide="arrow-left" aria-hidden="true"></i>
+                </button>
+                <button type="button" id="reviews-next" class="circle-arrow-btn" aria-label="Next review">
+                  <i data-lucide="arrow-right" aria-hidden="true"></i>
+                </button>
+              </div>
+            </div>
+
+            <div
+              class="reviews-track"
+              id="reviews-track"
+              tabindex="0"
+              aria-label="Client reviews carousel"
+            >
+              <!-- Populated from CONFIG.reviews.items -->
+            </div>
+          </div>
+
+          <div class="reviews-footer reveal">
+            <a
+              href="https://wa.me/917527974172?text=Hi%20The%20Green%20Builders%2C%20I%20would%20like%20to%20share%20my%20review."
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn-pill btn-pill--outline"
+              data-magnetic
+            >
+              <i data-lucide="message-square-plus" aria-hidden="true"></i>
+              <span data-i18n="reviews.shareCta">Share your experience</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================================================================
+           4.8 MEET THE TEAM
+           ================================================================ -->
+      <section id="team" class="section section--tinted">
+        <div class="container">
+          <div class="section-head reveal">
+            <p class="section-kicker" data-i18n="team.kicker">Our People</p>
+            <h2 class="section-title" data-i18n="team.title">Meet the people building your home</h2>
+            <p class="section-lead" data-i18n="team.lead">
+              Architects, civil engineers, interior planners, and site supervisors who stay accountable to your family from day one.
+            </p>
+          </div>
+
+          <!-- 6-card responsive grid populated from CONFIG.team -->
+          <div class="team-grid" id="team-grid"></div>
+
+          <!-- Closing Careers Banner -->
+          <div class="careers-banner reveal">
+            <div>
+              <h3 data-i18n="team.careersTitle">Want to join our team?</h3>
+              <p data-i18n="team.careersCopy">
+                We welcome dedicated site engineers, 3D designers, and interior craftsmen based in and around Jalandhar.
+              </p>
+            </div>
+            <a
+              href="https://wa.me/917527974172?text=Hi%20The%20Green%20Builders%2C%20I%20am%20interested%20in%20career%20opportunities%20with%20your%20team."
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn-pill btn-pill--green"
+              data-magnetic
+            >
+              <i data-lucide="briefcase" aria-hidden="true"></i>
+              <span data-i18n="team.careersCta">Connect for Careers</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================================================================
+           4.9 WHY CHOOSE US
+           ================================================================ -->
+      <section id="why-us" class="section section--light">
+        <div class="container">
+          <div class="section-head reveal">
+            <p class="section-kicker" data-i18n="why.kicker">Our Commitment</p>
+            <h2 class="section-title" data-i18n="why.title">Why Jalandhar families trust The Green Builders</h2>
+          </div>
+
+          <div class="why-grid">
+            <article class="why-item reveal">
+              <span class="why-item__icon"><i data-lucide="file-check-2" aria-hidden="true"></i></span>
+              <h3 data-i18n="why.items.0.title">Transparent Pricing</h3>
+              <p data-i18n="why.items.0.desc">Clear per-sq-ft packages starting at Rs 1,450 with itemised material lists and zero surprise billing.</p>
+            </article>
+            <article class="why-item reveal">
+              <span class="why-item__icon"><i data-lucide="cube" aria-hidden="true"></i></span>
+              <h3 data-i18n="why.items.1.title">3D Design Before Construction</h3>
+              <p data-i18n="why.items.1.desc">Preview your facade, rooms, and lighting in 3D before breaking ground to avoid costly site rework.</p>
+            </article>
+            <article class="why-item reveal">
+              <span class="why-item__icon"><i data-lucide="shield-check" aria-hidden="true"></i></span>
+              <h3 data-i18n="why.items.2.title">Quality Materials</h3>
+              <p data-i18n="why.items.2.desc">Trusted structural steel, branded cement, durable plumbing, and neat marble and woodwork finishes.</p>
+            </article>
+            <article class="why-item reveal">
+              <span class="why-item__icon"><i data-lucide="calendar-check" aria-hidden="true"></i></span>
+              <h3 data-i18n="why.items.3.title">On-Time Delivery</h3>
+              <p data-i18n="why.items.3.desc">Planned stage schedules and regular site supervision keep your handover date predictable.</p>
+            </article>
+            <article class="why-item why-item--wide reveal">
+              <span class="why-item__icon"><i data-lucide="map-pin" aria-hidden="true"></i></span>
+              <div>
+                <h3 data-i18n="why.items.4.title">Local Jalandhar Team</h3>
+                <p data-i18n="why.items.4.desc">Based right at Janta Colony Market near Maqsudan — walk into our office anytime or visit our active nearby sites in person.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================================================================
+           4.10 FAQ ACCORDION
+           ================================================================ -->
+      <section id="faq" class="section section--tinted">
+        <div class="container container--narrow">
+          <div class="section-head reveal">
+            <p class="section-kicker" data-i18n="faq.kicker">Common Questions</p>
+            <h2 class="section-title" data-i18n="faq.title">Clear answers before you start building</h2>
+          </div>
+
+          <div class="faq-list reveal" id="faq-list">
+            <!-- Populated dynamically with localized Q&A -->
+          </div>
+        </div>
+      </section>
+
+      <!-- ================================================================
+           4.11 CONTACT FORM + DETAILS + GOOGLE MAP
+           ================================================================ -->
+      <section id="contact" class="section section--light">
+        <div class="container">
+          <div class="section-head reveal">
+            <p class="section-kicker" data-i18n="contact.kicker">Start Your Home Journey</p>
+            <h2 class="section-title" data-i18n="contact.title">Get a free site consultation &amp; quote</h2>
+            <p class="section-lead" data-i18n="contact.lead">
+              Tell us about your plot or renovation idea. Submitting opens a pre-filled WhatsApp message directly to our team in Jalandhar.
+            </p>
+          </div>
+
+          <div class="contact-grid reveal">
+            <form id="contact-form" class="contact-form" novalidate>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="cf-name" data-i18n="contact.form.name">Full Name</label>
+                  <input type="text" id="cf-name" name="name" placeholder="e.g. Gurpreet Singh" required autocomplete="name" />
+                  <span class="field-error" id="err-name" role="alert"></span>
+                </div>
+                <div class="form-group">
+                  <label for="cf-phone" data-i18n="contact.form.phone">Phone / WhatsApp Number</label>
+                  <input type="tel" id="cf-phone" name="phone" placeholder="+91 98XXX XXXXX" required autocomplete="tel" />
+                  <span class="field-error" id="err-phone" role="alert"></span>
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="cf-plot" data-i18n="contact.form.plot">Plot Size (sq ft or Marla)</label>
+                  <input type="text" id="cf-plot" name="plot" placeholder="e.g. 1,500 sq ft / 5 Marla" required />
+                  <span class="field-error" id="err-plot" role="alert"></span>
+                </div>
+                <div class="form-group">
+                  <label for="cf-service" data-i18n="contact.form.service">Service Needed</label>
+                  <select id="cf-service" name="service" required>
+                    <option value="Home Construction">Home Construction (Turnkey)</option>
+                    <option value="Planning">Architectural Planning</option>
+                    <option value="3D Modelling">3D Modelling &amp; Elevation</option>
+                    <option value="Interiors">Home Interiors</option>
+                    <option value="Civil Structure">Civil Structure Only</option>
+                    <option value="Custom Floor Plan">Custom Floor Plan</option>
+                    <option value="Renovation">Home Renovation</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="cf-message" data-i18n="contact.form.message">Project Details / Locality</label>
+                <textarea
+                  id="cf-message"
+                  name="message"
+                  rows="4"
+                  placeholder="Share your Jalandhar locality, preferred number of floors, or any questions..."
+                ></textarea>
+              </div>
+
+              <button type="submit" class="btn-pill btn-pill--green form-submit" data-magnetic>
+                <i data-lucide="send" aria-hidden="true"></i>
+                <span data-i18n="contact.form.submit">Send Enquiry on WhatsApp</span>
+              </button>
+
+              <div class="form-status" id="contact-status" hidden aria-live="polite">
+                <p id="contact-status-msg"></p>
+                <a id="contact-wa-fallback" href="#" target="_blank" rel="noopener noreferrer" class="btn-pill btn-pill--outline">
+                  Open WhatsApp Message
+                </a>
+              </div>
+            </form>
+
+            <div class="contact-info">
+              <div class="contact-cards">
+                <a href="tel:+917527974172" class="contact-detail-card">
+                  <span class="contact-detail-card__icon"><i data-lucide="phone-call" aria-hidden="true"></i></span>
+                  <div>
+                    <span class="contact-detail-card__label" data-i18n="contact.callUs">Call or WhatsApp</span>
+                    <strong class="contact-detail-card__val">+91 75279 74172</strong>
+                  </div>
+                </a>
+
+                <div class="contact-detail-card">
+                  <span class="contact-detail-card__icon"><i data-lucide="map-pin" aria-hidden="true"></i></span>
+                  <div>
+                    <span class="contact-detail-card__label" data-i18n="contact.office">Office Address</span>
+                    <strong class="contact-detail-card__val">45, Janta Colony Market, near Maqsudan, Jalandhar, Punjab, India</strong>
+                  </div>
+                </div>
+
+                <div class="contact-detail-card">
+                  <span class="contact-detail-card__icon"><i data-lucide="clock" aria-hidden="true"></i></span>
+                  <div>
+                    <span class="contact-detail-card__label" data-i18n="contact.hoursLabel">Office Hours</span>
+                    <strong class="contact-detail-card__val" data-i18n="contact.hoursVal">Mon – Sat: 9:30 AM – 7:00 PM</strong>
+                  </div>
+                </div>
+
+                <a id="contact-email-link" href="mailto:info@thegreenbuilders.in" class="contact-detail-card">
+                  <span class="contact-detail-card__icon"><i data-lucide="mail" aria-hidden="true"></i></span>
+                  <div>
+                    <span class="contact-detail-card__label" data-i18n="contact.emailLabel">Email</span>
+                    <strong class="contact-detail-card__val" id="contact-email-val">info@thegreenbuilders.in</strong>
+                  </div>
+                </a>
+              </div>
+
+              <div class="map-frame">
+                <iframe
+                  title="The Green Builders location map — Janta Colony Market, Maqsudan, Jalandhar"
+                  src="https://www.google.com/maps?q=Janta+Colony+Market,+Maqsudan,+Jalandhar,+Punjab,+India&output=embed"
+                  loading="lazy"
+                  referrerpolicy="no-referrer-when-downgrade"
+                  allowfullscreen
+                ></iframe>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ================================================================
+         4.12 FOOTER
+         ================================================================ -->
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <a href="#top" class="brand-lockup brand-lockup--footer">
+              <span class="brand-emblem">
+                <img src="/logo.png" alt="The Green Builders logo" width="36" height="36" loading="lazy" />
+              </span>
+              <span class="brand-name">The Green Builders</span>
+            </a>
+            <p class="footer-tagline" data-i18n="footer.tagline">
+              Aapke Sapno Ka Ghar, Hamari Zimmedari — Your Dream Home, Our Responsibility.
+            </p>
+            <div class="footer-socials" id="footer-socials" aria-label="Social links">
+              <!-- Populated from CONFIG.socials -->
+            </div>
+          </div>
+
+          <div class="footer-col">
+            <h3 data-i18n="footer.quickLinks">Quick Links</h3>
+            <ul>
+              <li><a href="#services" data-i18n="nav.services">Services</a></li>
+              <li><a href="#showcase" data-i18n="nav.showcase">3D Showcase</a></li>
+              <li><a href="#projects" data-i18n="nav.projects">Projects</a></li>
+              <li><a href="#floor-plans" data-i18n="nav.floorPlans">Floor Plans</a></li>
+              <li><a href="#estimator" data-i18n="nav.estimator">Cost Estimator</a></li>
+              <li><a href="#reviews" data-i18n="nav.reviews">Reviews</a></li>
+              <li><a href="#team" data-i18n="nav.team">Team</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h3 data-i18n="footer.services">Services</h3>
+            <ul>
+              <li><a href="#services" data-i18n="services.items.0.title">Planning</a></li>
+              <li><a href="#services" data-i18n="services.items.1.title">3D Modelling</a></li>
+              <li><a href="#services" data-i18n="services.items.2.title">Interiors</a></li>
+              <li><a href="#services" data-i18n="services.items.3.title">Civil Structure</a></li>
+              <li><a href="#services" data-i18n="services.items.4.title">Home Construction</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h3 data-i18n="footer.contact">Contact</h3>
+            <ul class="footer-contact-list">
+              <li>45, Janta Colony Market, near Maqsudan, Jalandhar, Punjab, India</li>
+              <li><a href="tel:+917527974172">+91 75279 74172</a></li>
+              <li><a id="footer-email" href="mailto:info@thegreenbuilders.in">info@thegreenbuilders.in</a></li>
+              <li data-i18n="footer.startingNote">Construction starting at Rs 1,450 / sq ft</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p>&copy; <span id="footer-year">2026</span> The Green Builders, Jalandhar. All rights reserved.</p>
+          <p class="footer-bottom__note" data-i18n="footer.builtFor">
+            Serving families across Jalandhar &amp; Punjab.
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Floating Bottom-Right Actions (WhatsApp, Call, Back-to-top) -->
+    <div class="floating-actions" id="floating-actions" aria-label="Quick contact actions">
+      <button
+        type="button"
+        id="back-to-top"
+        class="fab fab--top"
+        aria-label="Back to top"
+        hidden
+      >
+        <i data-lucide="arrow-up" aria-hidden="true"></i>
+      </button>
+      <a href="tel:+917527974172" class="fab fab--call" aria-label="Call +91 75279 74172">
+        <i data-lucide="phone" aria-hidden="true"></i>
+      </a>
+      <a
+        href="https://wa.me/917527974172?text=Hi%20The%20Green%20Builders%2C%20I%20would%20like%20to%20discuss%20my%20home%20construction%20project."
+        target="_blank"
+        rel="noopener noreferrer"
+        class="fab fab--wa"
+        aria-label="Chat on WhatsApp"
+      >
+        <i data-lucide="message-circle" aria-hidden="true"></i>
+      </a>
+    </div>
+
+    <!-- ================================================================
+         LIGHTBOX MODAL (PROJECTS GALLERY)
+         ================================================================ -->
+    <div id="lightbox" class="modal" role="dialog" aria-modal="true" aria-label="Project image viewer" hidden>
+      <div class="modal__backdrop" data-close-lightbox></div>
+      <div class="lightbox__content">
+        <button type="button" class="lightbox__close" data-close-lightbox aria-label="Close lightbox">
+          <i data-lucide="x" aria-hidden="true"></i>
+        </button>
+        <button type="button" class="lightbox__nav lightbox__nav--prev" id="lb-prev" aria-label="Previous image">
+          <i data-lucide="chevron-left" aria-hidden="true"></i>
+        </button>
+        <figure class="lightbox__figure" id="lb-figure">
+          <img id="lb-img" src="" alt="" />
+          <figcaption class="lightbox__caption">
+            <div>
+              <strong id="lb-title"></strong>
+              <span id="lb-category"></span>
+            </div>
+            <span id="lb-counter" class="lightbox__counter"></span>
+          </figcaption>
+        </figure>
+        <button type="button" class="lightbox__nav lightbox__nav--next" id="lb-next" aria-label="Next image">
+          <i data-lucide="chevron-right" aria-hidden="true"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- ================================================================
+         VIDEO TESTIMONIAL PLACEHOLDER MODAL
+         ================================================================ -->
+    <div id="video-modal" class="modal" role="dialog" aria-modal="true" aria-label="Client video testimonial" hidden>
+      <div class="modal__backdrop" data-close-video></div>
+      <div class="video-modal__card">
+        <button type="button" class="icon-close-btn video-modal__close" data-close-video aria-label="Close video dialog">
+          <i data-lucide="x" aria-hidden="true"></i>
+        </button>
+        <div class="video-modal__stage" id="video-modal-stage">
+          <div class="video-placeholder">
+            <span class="video-placeholder__icon"><i data-lucide="film" aria-hidden="true"></i></span>
+            <h3>Video Testimonial Slot</h3>
+            <p>
+              Replace <code>CONFIG.reviews.featured.videoUrl</code> with your YouTube embed or MP4 testimonial URL to play a real client walkthrough video here.
+            </p>
+            <a
+              href="https://wa.me/917527974172?text=Hi%20The%20Green%20Builders%2C%20I%20would%20like%20to%20see%20recent%20client%20site%20videos."
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn-pill btn-pill--green"
+            >
+              Request Recent Site Videos on WhatsApp
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Plain Vanilla JS Application -->
+    <script type="module" src="/src/app.js"></script>
+  </body>
+</html>
