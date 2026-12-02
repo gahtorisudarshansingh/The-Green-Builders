@@ -69,95 +69,95 @@ const CONFIG = {
   // 3D Showcase models (replace .glb files in /public/models/ with your own exports)
   models: {
     house: {
-      src: "/models/casa_di_abitazione.glb",
-      poster: "/render-elevation-01.jpg",
+      src: "./models/casa_di_abitazione.glb",
+      poster: "./render-elevation-01.jpg",
       nameKey: "showcase.tabHouse",
-      fallbackImg: "/render-elevation-01.jpg",
+      fallbackImg: "./render-elevation-01.jpg",
     },
     interior: {
-      src: "/models/loft_16_interior.glb",
-      poster: "/interior-01.jpg",
+      src: "./models/loft_16_interior.glb",
+      poster: "./interior-01.jpg",
       nameKey: "showcase.tabInterior",
-      fallbackImg: "/interior-01.jpg",
+      fallbackImg: "./interior-01.jpg",
     },
   },
 
   // Projects gallery using uploaded company assets
   projects: [
     {
-      src: "/render-elevation-01.jpg",
+      src: "./render-elevation-01.jpg",
       category: "houses",
       title: "Contemporary 2-Storey Residence Elevation",
       location: "Jalandhar · 3D Elevation",
     },
     {
-      src: "/project-night-01.jpg",
+      src: "./project-night-01.jpg",
       category: "houses",
       title: "Illuminated Modern Duplex at Dusk",
       location: "Jalandhar · Completed Home",
     },
     {
-      src: "/project-facade-01.jpg",
+      src: "./project-facade-01.jpg",
       category: "houses",
       title: "Minimalist Porch & Balcony Facade",
       location: "Jalandhar · 3D Design",
     },
     {
-      src: "/assets/aistudio/project-facade-0_21990308.png",
+      src: "./assets/aistudio/project-facade-0_21990308.png",
       category: "houses",
       title: "Green-Terrace Corner Villa Design",
       location: "Punjab · 3D Architectural Render",
     },
     {
-      src: "/assets/aistudio/project-apartment-02_4fc8ccac.png",
+      src: "./assets/aistudio/project-apartment-02_4fc8ccac.png",
       category: "houses",
       title: "Completed 2-Storey Family Home",
       location: "Jalandhar · Turnkey Handover",
     },
     {
-      src: "/project-apartments-01.jpg",
+      src: "./project-apartments-01.jpg",
       category: "apartments",
       title: "Multi-Storey Residential Apartment Block",
       location: "Jalandhar · Civil & Finishing",
     },
     {
-      src: "/interior-01.jpg",
+      src: "./interior-01.jpg",
       category: "interiors",
       title: "Bookmatched Marble Living Room & Designer Doors",
       location: "Jalandhar · Interiors",
     },
     {
-      src: "/interior-02.jpg",
+      src: "./interior-02.jpg",
       category: "interiors",
       title: "Sunlit Entrance Hall & Mirror-Polish Flooring",
       location: "Jalandhar · Interiors",
     },
     {
-      src: "/interior-03.jpg",
+      src: "./interior-03.jpg",
       category: "interiors",
       title: "Open Family Lobby with Vanity Nook",
       location: "Jalandhar · Interiors",
     },
     {
-      src: "/interior-04.jpg",
+      src: "./interior-04.jpg",
       category: "interiors",
       title: "Warm Accent Bedroom & Custom Laminate Door",
       location: "Jalandhar · Interiors",
     },
     {
-      src: "/interior-05.jpg",
+      src: "./interior-05.jpg",
       category: "interiors",
       title: "Modular Kitchen Cabinetry & Granite Countertop",
       location: "Jalandhar · Interiors",
     },
     {
-      src: "/interior-06.jpg",
+      src: "./interior-06.jpg",
       category: "interiors",
       title: "Completed Hallway & Geometric Flush Doors",
       location: "Jalandhar · Interiors",
     },
     {
-      src: "/construction-01.jpg",
+      src: "./construction-01.jpg",
       category: "construction",
       title: "RCC Column Foundation & Structural Work",
       location: "Jalandhar · Active Civil Site",
@@ -167,7 +167,7 @@ const CONFIG = {
   // Floor plans
   floorPlans: {
     ground: {
-      src: "/plan-ground-01.jpg",
+      src: "./plan-ground-01.jpg",
       titleKey: "plans.ground",
       desc: "Practical ground-level layout with welcoming living room, accessible bedroom, attached bath, kitchen, and staircase.",
       rooms: [
@@ -179,7 +179,7 @@ const CONFIG = {
       ],
     },
     groundTop: {
-      src: "/assets/aistudio/plan-first-03_46c0fa42.jpeg",
+      src: "./assets/aistudio/plan-first-03_46c0fa42.jpeg",
       titleKey: "plans.groundTop",
       desc: "Top-down orthographic view of the Ground Floor plan showing clear door swings, tile grid, and room circulation.",
       rooms: [
@@ -191,7 +191,7 @@ const CONFIG = {
       ],
     },
     first: {
-      src: "/plan-first-01.jpg",
+      src: "./plan-first-01.jpg",
       titleKey: "plans.first",
       desc: "Spacious upper-level family floor featuring two bright bedrooms, a central lounge, and a secondary kitchen.",
       rooms: [
@@ -202,7 +202,7 @@ const CONFIG = {
       ],
     },
     apartment: {
-      src: "/assets/aistudio/plan-first-01_e253e991.jpeg",
+      src: "./assets/aistudio/plan-first-01_e253e991.jpeg",
       titleKey: "plans.apartment",
       desc: "Sample modern compact 1BHK apartment layout featuring an open island kitchen, lounge, and walk-in laundry alcove.",
       rooms: [
@@ -235,7 +235,7 @@ const CONFIG = {
       clientName: "Homeowner Family", // [PLACEHOLDER - Client name]
       locality: "Model Town, Jalandhar",
       projectType: "2-storey house",
-      thumb: "/render-elevation-01.jpg",
+      thumb: "./render-elevation-01.jpg",
       videoUrl: "", // [PLACEHOLDER - paste YouTube embed or MP4 URL]
     },
     // [SAMPLE - replace with real reviews] (Do NOT label as verified)
@@ -246,7 +246,7 @@ const CONFIG = {
         name: "Homeowner", // [SAMPLE - replace with client name]
         locality: "Model Town",
         projectType: "2-storey house",
-        thumb: "/render-elevation-01.jpg",
+        thumb: "./render-elevation-01.jpg",
         initials: "MT",
         avatarColor: "#0B6B1F",
       },
@@ -256,7 +256,7 @@ const CONFIG = {
         name: "Homeowner", // [SAMPLE - replace with client name]
         locality: "Maqsudan",
         projectType: "Interiors",
-        thumb: "/interior-01.jpg",
+        thumb: "./interior-01.jpg",
         initials: "MQ",
         avatarColor: "#0A9F2B",
       },
@@ -266,7 +266,7 @@ const CONFIG = {
         name: "Homeowner", // [SAMPLE - replace with client name]
         locality: "Basti Danishmandan",
         projectType: "2-storey house",
-        thumb: "/project-night-01.jpg",
+        thumb: "./project-night-01.jpg",
         initials: "BD",
         avatarColor: "#06330F",
       },
@@ -276,7 +276,7 @@ const CONFIG = {
         name: "Homeowner", // [SAMPLE - replace with client name]
         locality: "Adampur Road",
         projectType: "Renovation",
-        thumb: "/project-facade-01.jpg",
+        thumb: "./project-facade-01.jpg",
         initials: "AR",
         avatarColor: "#8B4A1F",
       },
@@ -286,7 +286,7 @@ const CONFIG = {
         name: "Homeowner", // [SAMPLE - replace with client name]
         locality: "Jalandhar",
         projectType: "Civil & Construction",
-        thumb: "/construction-01.jpg",
+        thumb: "./construction-01.jpg",
         initials: "JL",
         avatarColor: "#1B6B3A",
       },
@@ -296,17 +296,17 @@ const CONFIG = {
         name: "Homeowner", // [SAMPLE - replace with client name]
         locality: "Jalandhar",
         projectType: "2-storey house",
-        thumb: "/interior-05.jpg",
+        thumb: "./interior-05.jpg",
         initials: "GB",
         avatarColor: "#2C5E2E",
       },
     ],
   },
 
-  // [SAMPLE - replace with real team names, bios, photos (/team-01.jpg ... /team-06.jpg)]
+  // [SAMPLE - replace with real team names, bios, photos (./team-01.jpg ... ./team-06.jpg)]
   team: [
     {
-      photo: "/team-01.jpg",
+      photo: "./team-01.jpg",
       initials: "FD",
       name: "[Name — Founder]", // [SAMPLE - replace]
       role: "Founder and Director",
@@ -317,7 +317,7 @@ const CONFIG = {
       phone: "+917527974172",
     },
     {
-      photo: "/team-02.jpg",
+      photo: "./team-02.jpg",
       initials: "CE",
       name: "[Name — Civil Engineer]", // [SAMPLE - replace]
       role: "Civil Engineer",
@@ -328,7 +328,7 @@ const CONFIG = {
       phone: "+917527974172",
     },
     {
-      photo: "/team-03.jpg",
+      photo: "./team-03.jpg",
       initials: "AD",
       name: "[Name — Architect]", // [SAMPLE - replace]
       role: "Architect and 3D Designer",
@@ -339,7 +339,7 @@ const CONFIG = {
       phone: "+917527974172",
     },
     {
-      photo: "/team-04.jpg",
+      photo: "./team-04.jpg",
       initials: "ID",
       name: "[Name — Interior Designer]", // [SAMPLE - replace]
       role: "Interior Designer",
@@ -350,7 +350,7 @@ const CONFIG = {
       phone: "+917527974172",
     },
     {
-      photo: "/team-05.jpg",
+      photo: "./team-05.jpg",
       initials: "SS",
       name: "[Name — Site Supervisor]", // [SAMPLE - replace]
       role: "Site Supervisor",
@@ -361,7 +361,7 @@ const CONFIG = {
       phone: "+917527974172",
     },
     {
-      photo: "/team-06.jpg",
+      photo: "./team-06.jpg",
       initials: "CR",
       name: "[Name — Client Relations]", // [SAMPLE - replace]
       role: "Client Relations Manager",
@@ -1298,7 +1298,7 @@ function initHeroScene() {
     houseImg.addEventListener("error", () => {
       if (!houseImg.dataset.fallbackApplied) {
         houseImg.dataset.fallbackApplied = "true";
-        houseImg.src = "/render-elevation-01.jpg";
+        houseImg.src = "./render-elevation-01.jpg";
         hero.classList.add("hero--no-sky");
       }
     });
