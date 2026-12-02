@@ -2,5 +2,7 @@
   "name": "The Green Builders",
   "description": "Home construction, architectural planning, 3D modelling, civil structure, and interiors in Jalandhar, Punjab. Starting at Rs 1,450 per sq ft.",
   "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
 }
